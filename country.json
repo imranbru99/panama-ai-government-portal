@@ -1,0 +1,419 @@
+{
+  "name": "Panama",
+  "slug": "panama",
+  "iso2": "PA",
+  "accent": "#005293",
+  "capital": "Panama City",
+  "officialName": "Republic of Panama",
+  "tagline": "Panama City desks for the Mulino cabinet and the corregimientos",
+  "population": "About 4.5 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Names President José Raúl Mulino, in office since July 2024",
+    "Uses MINSA, MEDUCA, MEF, MIDES and the security ministry by their real roles",
+    "Routes by province, district and corregimiento, from Panamá and David to Colón and Bocas del Toro"
+  ],
+  "priorityServices": [
+    "minsa",
+    "meduca",
+    "mef",
+    "seguridad",
+    "mides",
+    "mida"
+  ],
+  "nationalFocus": "Corregimiento counters under the Mulino cabinet, for health, school, tax and social-development files.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Corregimiento"
+    ],
+    "regions": [
+      {
+        "name": "Panamá",
+        "districts": [
+          {
+            "name": "Panamá",
+            "areas": [
+              "San Felipe",
+              "Bella Vista"
+            ]
+          },
+          {
+            "name": "San Miguelito",
+            "areas": [
+              "Belisario Porras",
+              "Amelia Denis"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chiriquí",
+        "districts": [
+          {
+            "name": "David",
+            "areas": [
+              "David",
+              "David Sur"
+            ]
+          },
+          {
+            "name": "Boquete",
+            "areas": [
+              "Bajo Boquete",
+              "Caldera"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Colón",
+        "districts": [
+          {
+            "name": "Colón",
+            "areas": [
+              "Barrio Norte",
+              "Barrio Sur"
+            ]
+          },
+          {
+            "name": "Portobelo",
+            "areas": [
+              "Portobelo",
+              "Cacique"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bocas del Toro",
+        "districts": [
+          {
+            "name": "Bocas del Toro",
+            "areas": [
+              "Bocas",
+              "Bastimentos"
+            ]
+          },
+          {
+            "name": "Changuinola",
+            "areas": [
+              "Changuinola",
+              "Almirante"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The President is head of state and head of government and appoints the ministers of state.",
+  "executive": "President José Raúl Mulino has led the executive since 1 July 2024. Checked 2 December 2026.",
+  "repoDescription": "Panama citizen desk for President José Raúl Mulino's cabinet, including the Ministerio de Salud, the Ministerio de Educación, and the Ministerio de Economía y Finanzas.",
+  "sources": [
+    "https://www.presidencia.gob.pa/",
+    "https://en.wikipedia.org/wiki/Politics_of_Panama"
+  ],
+  "ministries": [
+    {
+      "slug": "minsa",
+      "name": "Ministerio de Salud",
+      "icon": "Stethoscope",
+      "description": "MINSA runs health regions, health centres and public hospitals, and the vaccination card those units use.",
+      "services": [
+        {
+          "name": "Health-centre file",
+          "description": "Open a file at the health centre for your corregimiento."
+        },
+        {
+          "name": "Vaccination-card copy",
+          "description": "Ask the centre for a copy of the vaccination card."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the centre for a referral into a regional hospital."
+        }
+      ],
+      "commonIssues": [
+        "File still held in another district",
+        "Doses given in another province are missing",
+        "Referral has no centre seal"
+      ],
+      "documentTips": [
+        "Bring the cédula and the previous card.",
+        "Tell the centre the province and the approximate dates."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a MINSA health-centre file",
+          "steps": [
+            {
+              "title": "Name the corregimiento",
+              "body": "Bella Vista and San Miguelito are different centres."
+            },
+            {
+              "title": "Bring the cédula",
+              "body": "A verbal list is not copied onto a new card without identity."
+            },
+            {
+              "title": "Keep the sealed slip",
+              "body": "Do not travel on an unsigned note."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "meduca",
+      "name": "Ministerio de Educación",
+      "icon": "GraduationCap",
+      "description": "MEDUCA runs official schools, the education regions and the school records used for transfers.",
+      "services": [
+        {
+          "name": "Official-school seat",
+          "description": "Ask the regional education office for a seat in an official school."
+        },
+        {
+          "name": "School-record transcript",
+          "description": "Request the notes a graduate needs for work or further study."
+        },
+        {
+          "name": "Teacher-posting check",
+          "description": "Confirm a teacher's posting before a school accepts the move."
+        }
+      ],
+      "commonIssues": [
+        "School says the corregimiento is outside its map",
+        "Notes use a different surname order",
+        "Letter names a school that has closed"
+      ],
+      "documentTips": [
+        "The birth certificate and the parent's cédula are required.",
+        "Quote the school, the year and the student code."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request an official-school seat",
+          "steps": [
+            {
+              "title": "Start at the region",
+              "body": "A school cannot invent a seat the region has not confirmed."
+            },
+            {
+              "title": "Match the birth certificate",
+              "body": "MEDUCA will not rewrite a surname without the civil record."
+            },
+            {
+              "title": "Ask the regional director",
+              "body": "A photocopy without the seal is not a posting."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "mef",
+      "name": "Ministerio de Economía y Finanzas",
+      "icon": "Receipt",
+      "description": "MEF and the revenue directorate handle tax registration, filings and the clearances contractors are asked to show.",
+      "services": [
+        {
+          "name": "RUC update",
+          "description": "Update a Registro Único de Contribuyente when a business changes district."
+        },
+        {
+          "name": "Paz y salvo",
+          "description": "Request the tax peace certificate a public body asks for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a tax receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "RUC still shows the old corregimiento",
+        "Certificate older than the body's window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the cédula and the notice of operations.",
+        "Quote the RUC and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a RUC",
+          "steps": [
+            {
+              "title": "Change the district",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the RUC",
+              "body": "A trade name can match more than one taxpayer."
+            },
+            {
+              "title": "Give the month",
+              "body": "The directorate will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "seguridad",
+      "name": "Ministerio de Seguridad Pública",
+      "icon": "Shield",
+      "description": "The public-security ministry covers the police framework and the record extracts residents need when a document is lost or a clearance is required.",
+      "services": [
+        {
+          "name": "Police record extract",
+          "description": "Request the extract a lost-document or employment file needs."
+        },
+        {
+          "name": "Clearance request",
+          "description": "Request a police clearance for a stated purpose."
+        },
+        {
+          "name": "Complaint follow-up",
+          "description": "Ask about a non-emergency complaint already filed at a station."
+        }
+      ],
+      "commonIssues": [
+        "Extract missing the station and the date",
+        "Purpose on the clearance does not match the employer letter",
+        "Follow-up has no complaint number"
+      ],
+      "documentTips": [
+        "Note both before you leave.",
+        "The letter must state the purpose."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a police record extract",
+          "steps": [
+            {
+              "title": "Keep the report number",
+              "body": "Other ministries ask for that number."
+            },
+            {
+              "title": "Match the purpose",
+              "body": "A clearance for one use is not reused for another."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A neighbourhood nickname is not the file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mides",
+      "name": "Ministerio de Desarrollo Social",
+      "icon": "HandHeart",
+      "description": "MIDES handles social-programme enrolment and the household files that are not the health ministry's clinical record.",
+      "services": [
+        {
+          "name": "Social-programme enrolment",
+          "description": "Apply for a MIDES social programme through the local office."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed programme payment."
+        },
+        {
+          "name": "Household update",
+          "description": "Update a programme file after a birth or a move."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the family cédulas",
+        "Complaint has no cédula",
+        "Update refused without the civil paper"
+      ],
+      "documentTips": [
+        "Every member you list needs a cédula or a birth certificate.",
+        "Quote the cédula and the last month you were paid."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Enrol in a MIDES programme",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            },
+            {
+              "title": "Bring the civil paper",
+              "body": "MIDES will not change a household from a verbal claim."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mida",
+      "name": "Ministerio de Desarrollo Agropecuario",
+      "icon": "Wheat",
+      "description": "MIDA registers agricultural producers and livestock movement papers across Panama's provinces and districts.",
+      "services": [
+        {
+          "name": "Producer registration",
+          "description": "Register a farm with the MIDA agency for your district."
+        },
+        {
+          "name": "Livestock movement paper",
+          "description": "Obtain the paper required to move animals between districts."
+        },
+        {
+          "name": "Support-list check",
+          "description": "Ask whether a registered producer is on the current support list."
+        }
+      ],
+      "commonIssues": [
+        "Plot described only as near the highway",
+        "Paper refused without a vaccination note",
+        "Name missing after a district move"
+      ],
+      "documentTips": [
+        "Name the district and the corregimiento.",
+        "Bring the last note from the agency."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a farm with MIDA",
+          "steps": [
+            {
+              "title": "Name the corregimiento",
+              "body": "The agency files by district."
+            },
+            {
+              "title": "Carry the note",
+              "body": "A checkpoint asks for the paper."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A new list is not opened under a different spelling."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
